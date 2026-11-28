@@ -1,0 +1,47 @@
+:root {
+  --bg: #15191f;
+  --panel: #1c2129;
+  --ink: #f1f3f5;
+  --muted: #9aa3ad;
+  --rule: #2c333d;
+  --accent: #ff6a1f;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 18px/1.55 "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 80px; }
+header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
+header.top img { width: 40px; height: 40px; border-radius: 50%; }
+header.top a { color: var(--ink); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+h1 { font-weight: 600; font-size: 34px; line-height: 1.15; margin: 0 0 12px; }
+.lede { color: var(--muted); margin: 0 0 32px; }
+.watch {
+  display: inline-block; margin-bottom: 40px; padding: 10px 16px;
+  border: 1px solid var(--rule); border-radius: 6px;
+  color: var(--ink); text-decoration: none;
+}
+.watch::before { content: "\25B6"; color: var(--accent); margin-right: 10px; font-size: 13px; }
+.watch:hover { border-color: var(--accent); }
+h2 {
+  font-weight: 600; font-size: 22px; margin: 44px 0 4px; padding-top: 18px;
+  border-top: 1px solid var(--rule);
+}
+h2 .t { font-family: "Barlow Condensed", sans-serif; color: var(--accent); margin-right: 10px; font-variant-numeric: tabular-nums; }
+.claim { color: var(--muted); margin: 0 0 16px; }
+ol.src { list-style: none; padding: 0; margin: 0; }
+ol.src li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+ol.src li:last-child { border-bottom: 0; }
+ol.src a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+ol.src .why { display: block; color: var(--muted); font-size: 16px; margin-top: 2px; }
+ul.eps { list-style: none; padding: 0; }
+ul.eps li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+ul.eps a { color: var(--ink); font-size: 20px; text-decoration: none; }
+ul.eps a:hover { color: var(--accent); }
+ul.eps span { display: block; color: var(--muted); font-size: 16px; }
+footer { margin-top: 56px; color: var(--muted); font-size: 15px; }
+footer a { color: var(--muted); }

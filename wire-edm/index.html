@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wire EDM sources</title>
+<meta name="description" content="Sources behind knavegreen's wire EDM video, grouped by chapter.">
+<link rel="icon" href="../kg.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=IBM+Plex+Sans+Condensed:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <header class="top"><img src="../kg.png" alt=""><a href="../">knavegreen sources</a></header>
+  <h1>How close to zero can a cut get?</h1>
+  <p class="lede">Every source behind the wire EDM video, grouped by the chapter that uses it. Where a number is our own arithmetic, the inputs are at the bottom. All links checked on December 1, 2026.</p>
+  <a class="watch" href="https://youtu.be/EQ2AujDKyp4">Watch the video</a>
+
+  <h2><span class="t">0:00</span>A pin that floats</h2>
+  <p class="claim">The pin that sinks slowly on trapped air, what a micron and a fit are, how tight ordinary machining gets, and why mold ejector holes are kept tight.</p>
+  <ol class="src">
+    <li><a href="https://www.bu.edu/epic/equipment/edm/">Boston University EPIC, EDM equipment page</a><span class="why">Wire EDM cuts only all the way through, so the hole has no bottom until the plate sits on a flat table.</span></li>
+    <li><a href="https://patents.google.com/patent/US10865718B2/en">Westport Power, US 10,865,718 B2, "Pressure regulating modules with controlled leak paths" (2020)</a><span class="why">How fast air leaks through the ring between a pin and its hole, including a pin leaning on one side. The sink time is worked out from this (see the arithmetic below).</span></li>
+    <li><a href="https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation">"Hagen–Poiseuille equation", Wikipedia</a><span class="why">The flow law behind the leak: thin gap, slow air. Used as a map to the physics.</span></li>
+    <li><a href="https://en.wikipedia.org/wiki/Viscosity">"Viscosity", Wikipedia</a><span class="why">Air's viscosity, about 18.5 µPa·s at 25 °C. The article itself marks that value "citation needed".</span></li>
+    <li><a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=114258">"Diameter of scalp hair", BioNumbers 114258 (Harvard), citing Wolfram 2003</a><span class="why">A hair is 60–80 µm thick, so "about sixty microns".</span></li>
+    <li><a href="https://www.protolabs.com/resources/design-tips/fine-tuning-tolerances-for-cnc-machined-parts/">Protolabs, "Fine-tuning tolerances for CNC machined parts"</a><span class="why">Standard machining tolerance ±0.13 mm: "about a tenth of a millimeter".</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11014020/">Gohari et al., "Cyber–physical systems for high-performance machining of difficult to cut materials in I5.0 era: a review", Sensors (2024)</a><span class="why">Cutting force, tool wear and heat each cause size errors in machining.</span></li>
+    <li><a href="https://moldmakingresource.com/wire-edm/">"8 ways to use wire EDM to cheat", Moldmaking Resource</a><span class="why">Ejector pin holes are finished on the wire machine after heat treat, for accurate size and location.</span></li>
+    <li><a href="https://www.fictiv.com/articles/injection-molding-ejection-systems-design-guide">Willson, "Ejection systems in injection molding", Fictiv (2025)</a><span class="why">Common ejector pins are 3–8 mm, spread over the part.</span></li>
+    <li><a href="https://www.machinedesign.com/mechanical-motion-systems/article/21836874/using-ejector-pins-properly-to-get-parts-out-of-molds">Adams, "Using ejector pins properly to get parts out of molds", Machine Design (2018)</a><span class="why">Where the pins go: under walls, rib ends and bosses.</span></li>
+    <li><a href="https://www.protolabs.com/en-gb/resources/guides-and-trend-reports/design-considerations-for-the-cosmetics-of-injection-moulded-plastic-parts/">Protolabs, "Design considerations for the cosmetics of injection-moulded plastic parts"</a><span class="why">Ejector pins leave a round mark on the back of the part.</span></li>
+    <li><a href="https://patents.google.com/patent/US5731014A/en">Tradesco Mold, US 5,731,014 A, "Modular injection mold assembly" (1998)</a><span class="why">The clearance around ejector pins is kept "quite small" so molten plastic doesn't seep past and show up as flash.</span></li>
+    <li><a href="https://dme.net/ejector-pins.php">DME, "Ejector pins"</a><span class="why">The pin maker: flash forms between a pin and its hole if the fit isn't right.</span></li>
+    <li><a href="https://patents.google.com/patent/US6752616B2/en">Starkey, US 6,752,616 B2, "Dry, lubricated ejector pins" (2004)</a><span class="why">Bores with about 0.0003–0.0006 in total clearance: the "eight to fifteen microns" in one patent.</span></li>
+    <li><a href="https://www.ptonline.com/articles/determining-vent-depths-in-injection-molding">Kulkarni, "Determining vent depths in injection molding", Plastics Technology (2018)</a><span class="why">A vent is sized to let air out but not the plastic; published vent depths run from about 13 µm (nylon) to 50 µm (ABS).</span></li>
+    <li><a href="https://www.ptonline.com/columns/why-ejector-pins-break-and-how-to-prevent-it-part-4">Fattori, "Why ejector pins break and how to prevent it: part 4", Plastics Technology (2018)</a><span class="why">Pin clearance should be slightly less than the plastic's vent depth. With the two below, this backs "thin enough to let the air out, but the plastic stalls".</span></li>
+    <li><a href="https://read.nxtbook.com/wiley/plasticsengineering/june2015/consultantscorner.html">Rosen, "Consultant's corner", Plastics Engineering (June 2015)</a><span class="why">How small a gap plastic gets into depends on how runny it is: vent depths from 0.013 to 0.076 mm.</span></li>
+  </ol>
+
+  <h2><span class="t">1:27</span>Cut by sparks</h2>
+  <p class="claim">The brass wire, the starter hole, one spark from start to finish, and how fast they come.</p>
+  <ol class="src">
+    <li><a href="https://online.flippingbook.com/view/954192180/1643">Machinery's Handbook, 31st ed. (Industrial Press, 2020), p. 1479, wire EDM</a><span class="why">The wire: brass, 0.05–0.30 mm, held to ±1 µm. Used once. A thin heat-affected skin.</span></li>
+    <li><a href="https://todaysmachiningworld.com/magazine/how-it-works-wire-edm/">Donohue, "How it works: wire EDM", Today's Machining World (2010)</a><span class="why">0.25 mm wire is the most common; the wire is the electrode and sparks across without touching; a drilled pilot hole to start; up to 250,000 sparks a second.</span></li>
+    <li><a href="https://www.thomannmusic.com/daddario_exl110.htm">D'Addario EXL110 string set, Thomann</a><span class="why">The high E string is 0.010 in, 0.254 mm: the same as 0.25 mm wire.</span></li>
+    <li><a href="https://en.wikipedia.org/wiki/Electrical_discharge_machining">"Electrical discharge machining", Wikipedia, citing Jameson, Electrical Discharge Machining (SME, 2001)</a><span class="why">A 0.25 mm wire cuts a slot about 0.335 mm wide: the water gap on each side is thinner than a hair.</span></li>
+    <li><a href="https://www.edmtechman.com/about.cfm?pg=2&amp;chap=2">Poco Graphite (Entegris), EDM Technical Manual, ch. 2</a><span class="why">One spark, start to finish: voltage climbs, the fluid breaks down, a crater melts, the fluid flushes it.</span></li>
+    <li><a href="https://www.edmtechman.com/about.cfm?pg=2&amp;chap=3">Poco Graphite (Entegris), EDM Technical Manual, ch. 3</a><span class="why">The voltage rises until it breaks through the gap.</span></li>
+    <li><a href="https://infoscience.epfl.ch/handle/20.500.14299/229930">Descoeudres, "Characterization of electrical discharge machining plasmas", EPFL thesis 3542 (2006)</a><span class="why">The spark's plasma forms in under 50 ns and is hottest in the first 500 ns, at about 8,100 K.</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8076258/">Papazoglou et al., "A study on electrical discharge machining of titanium grade 2 with experimental and theoretical analysis", Scientific Reports (2021)</a><span class="why">Spark temperature estimates of 6,000–12,000 °C.</span></li>
+    <li><a href="https://online.flippingbook.com/view/954192180/1641">Machinery's Handbook, 31st ed., p. 1477</a><span class="why">Spark temperatures "generally exceed 3,800 °C". With the two above: "thousands of degrees".</span></li>
+    <li><a href="https://online.flippingbook.com/view/954192180/1636">Machinery's Handbook, 31st ed., p. 1472</a><span class="why">Each spark cycle lasts a few microseconds, and fresh fluid flushes the debris away.</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11857508/">Alinaghizadeh, Azarhoushang, Hadad, "The influence of contour form geometric features and the number of cutting passes on the surface quality characteristics and critical points of cutting tools fabricated by wire electrical discharge machining (WEDM)", Micromachines (2025)</a><span class="why">Its test settings, 0.75 µs on and 30 µs off, give about 32,000 sparks a second: "tens of thousands".</span></li>
+    <li><a href="https://help.autodesk.com/cloudhelp/2024/ENU/FCAM/files/GUID-84AE09F1-379D-461C-950F-66824F60914F.htm">Autodesk FeatureCAM 2024 help, "Offset method"</a><span class="why">The control steers the wire along the programmed path plus its offset.</span></li>
+  </ol>
+
+  <h2><span class="t">2:41</span>A wire used once</h2>
+  <p class="claim">Why the wire keeps moving, how fast, and where it goes after.</p>
+  <ol class="src">
+    <li><a href="https://online.flippingbook.com/view/954192180/1643">Machinery's Handbook, 31st ed., p. 1479</a><span class="why">The wire is used only once, so the piece in the cut is always round; drawn wire is made to ±1 µm.</span></li>
+    <li><a href="https://sodick.com/blog/edm-wire-explained-types-of-edm-wire-and-how-to-choose-the-right-one/">Sodick, "EDM wire explained" (2026)</a><span class="why">Reused wire would cut inconsistently, break more and lose accuracy.</span></li>
+    <li><a href="https://www.slideshare.net/slideshow/bed13edmbroschregbinterneteng/48162102">bedra (Berkenhoff), EDM wire brochure, on SlideShare</a><span class="why">The wire maker's run-off tables at 6, 9, 12 and 15 m/min.</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12114324/">Adjei-Yeboah and Jahan, "Study of corner and shape accuracies in wire electro-discharge machining of fin and gear profiles and taper cutting", Micromachines (2025)</a><span class="why">Wire feeds of 6.7–14.1 m/min in a published test.</span></li>
+    <li><a href="https://www.mcmachinery.com/product/mv2400-r-advance-plus-m800-wire-edm/">MC Machinery (Mitsubishi), MV2400-R Advance Plus</a><span class="why">A wire chopper as standard equipment.</span></li>
+    <li><a href="https://sales.sodick.com/products/wire-edm/alc600g">Sodick ALC600G</a> and <a href="https://sodick.com/product/aln600gh/">Sodick ALN600GH</a><span class="why">The wire chopper as an option.</span></li>
+    <li><a href="https://patents.google.com/patent/US5874702A/en">Sodick, US 5,874,702 A, "Wire cut electrical discharge machine" (1999)</a><span class="why">The older way: used wire wound off by rollers and dropped into a container. Chopped or dropped in a bin, it's sold as scrap.</span></li>
+  </ol>
+
+  <h2><span class="t">3:18</span>Wider than the wire</h2>
+  <p class="claim">The overcut, the offset, and why one lap isn't enough.</p>
+  <ol class="src">
+    <li><a href="https://en.wikipedia.org/wiki/Electrical_discharge_machining">"Electrical discharge machining", Wikipedia, citing Jameson (SME, 2001)</a><span class="why">Sparks jump from the wire's sides too; 0.25 mm wire, 0.335 mm slot.</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11857508/">Alinaghizadeh, Azarhoushang, Hadad, Micromachines (2025)</a><span class="why">A one-pass offset that puts the wire's edge 31 µm from the wall. With the line above: "thirty to forty microns on each side".</span></li>
+    <li><a href="https://help.autodesk.com/cloudhelp/2024/ENU/FCAM/files/GUID-84AE09F1-379D-461C-950F-66824F60914F.htm">Autodesk FeatureCAM 2024 help, "Offset method"</a><span class="why">The offset is the wire radius plus the spark gap (plus any finishing allowance), from the machine builder's tables.</span></li>
+    <li><a href="https://patents.google.com/patent/US9199325B2/en">Fanuc, US 9,199,325 B2, "Wire electric discharge machine performing distortion removing machining" (2015)</a><span class="why">Steel with stress inside moves as it's cut: "which it rarely does".</span></li>
+    <li><a href="https://yijinsolution.com/cnc-guides/wire-edm-machining-guide/">Yijin Solution, "Wire EDM machining" guide</a> and <a href="https://www.xometry.com/resources/machining/wire-edm-machining/">Xometry, "Wire EDM manufacturing"</a><span class="why">Two vendor guides: one pass holds about ±0.05 mm; skims bring it to about ±0.005–0.01 mm.</span></li>
+  </ol>
+
+  <h2><span class="t">4:06</span>Steel that moves</h2>
+  <p class="claim">Hardening, locked-in stress, the rough cut and the skims.</p>
+  <ol class="src">
+    <li><a href="https://nsm-ny.com/d-2-data-sheet/">Niagara Specialty Metals, "D-2 data sheet"</a><span class="why">D2 tool steel is hardened from 1,010 °C: "about a thousand degrees".</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6479973/">Lozano et al., "X-ray determination of compressive residual stresses in spring steel generated by high-speed water quenching", Materials (2019)</a><span class="why">Quenching leaves stress locked inside the steel.</span></li>
+    <li><a href="https://patents.google.com/patent/US9199325B2/en">Fanuc, US 9,199,325 B2 (2015)</a><span class="why">Stress is released as the cut goes, the work distorts, and the usual fix is to leave a margin for it.</span></li>
+    <li><a href="https://help.autodesk.com/cloudhelp/2024/ENU/FCAM/files/GUID-84AE09F1-379D-461C-950F-66824F60914F.htm">Autodesk FeatureCAM 2024 help, "Offset method"</a><span class="why">A finishing allowance keeps the rough cut back from the line; each pass gets its own offset.</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11857508/">Alinaghizadeh, Azarhoushang, Hadad, Micromachines (2025)</a><span class="why">The published test: the wire's edge 61 µm from the final line on the rough cut, then 15, then 3. Run in an oil bath on one machine.</span></li>
+    <li><a href="https://sodick.com/categories/edm/">Sodick, EDM articles (2026)</a> and <a href="https://todaysmachiningworld.com/magazine/how-it-works-wire-edm/">Donohue, Today's Machining World</a><span class="why">A rough cut, then skims: Sodick mentions up to 7.</span></li>
+    <li><a href="https://www.edmtechman.com/about.cfm?pg=2&amp;chap=3">Poco Graphite (Entegris), EDM Technical Manual, ch. 3</a><span class="why">Peak current and on-time set the crater size: smaller sparks, smaller craters.</span></li>
+  </ol>
+
+  <h2><span class="t">5:27</span>The warm afternoon</h2>
+  <p class="claim">Spark heat, room heat, and the machine's chilled water.</p>
+  <ol class="src">
+    <li><a href="https://online.flippingbook.com/view/954192180/1643">Machinery's Handbook, 31st ed., p. 1479</a><span class="why">With the right on and off times, the heat-affected skin of a wire cut stays under 1 µm. The water goes through a deionizer in the cooling system.</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10673038/">Alinaghizadeh, Hadad, Azarhoushang, "Experimental study of the surface quality of form-cutting tools manufactured via wire electrical discharge machining using different process parameters", Micromachines (2023)</a><span class="why">The melted skin gets thinner with gentler passes.</span></li>
+    <li><a href="https://www.edmtechman.com/about.cfm?pg=4">Poco Graphite (Entegris), EDM Technical Manual, glossary</a><span class="why">The fluid in the gap also cools the work. (From our sinker EDM research; the closest direct source for "flowing water carries it off".)</span></li>
+    <li><a href="https://amesweb.info/Materials/Linear_Thermal_Expansion_Coefficient_of_Steel.aspx">AmesWeb, "Linear thermal expansion coefficient of steel", citing ASM Ready Reference: Thermal Properties of Metals (ASM International, 2002)</a><span class="why">Steel grows 10.5–12.2 millionths per degree: about a micron per degree for a 100 mm plate.</span></li>
+    <li><a href="https://patents.google.com/patent/US6008461A/en">Mitsubishi Electric, US 6,008,461 A, "Wire electrode discharge machining apparatus" (1999)</a><span class="why">Even in a temperature-controlled room, "room temperature is varied approximately 1.5° C. for a day".</span></li>
+    <li><a href="https://sales.sodick.com/products/wire-edm/alc600g">Sodick ALC600G</a><span class="why">A ±3 µm sample part, 100 mm thick, took 2 h 57 min: "a precise cut can take hours". Also lists a dielectric cooling unit.</span></li>
+    <li><a href="https://www.mcmachinery.com/product/mv2400-r-advance-plus-m800-wire-edm/">MC Machinery (Mitsubishi), MV2400-R Advance Plus</a><span class="why">A dielectric fluid chiller as standard.</span></li>
+    <li><a href="https://www.teyuchiller.com/refrigeration-water-chiller-for-wire-edm-machine_p52.html">Teyu, CW-6000 chiller for wire EDM</a><span class="why">A chiller sold for wire EDM, rated to hold ±0.5 °C. No machine maker we could open publishes its own number.</span></li>
+    <li><a href="https://patents.google.com/patent/US5410119A/en">Agie Charmilles, US 5,410,119 A, "Thermostable wire cutting electro-erosion machine" (1995)</a> and <a href="https://patents.google.com/patent/US9217612B2/en">Fanuc, US 9,217,612 B2, "Temperature monitor of wire electric discharge machine" (2015)</a><span class="why">Heat from the room and the machine costs accuracy; machines control the fluid's temperature and alarm when it drifts.</span></li>
+  </ol>
+
+  <h2><span class="t">6:19</span>The last two microns</h2>
+  <p class="claim">The wire that bows, the slot it leaves, and the best a machine guarantees.</p>
+  <ol class="src">
+    <li><a href="https://patents.google.com/patent/US4703143A/en">Amada, US 4,703,143 A, "Wire EDM method for preventing wire lagging during machining of an angular corner and workpiece position control" (1987)</a><span class="why">Each spark pushes back on the wire and bows it; more tension helps but can't bring the bending to zero.</span></li>
+    <li><a href="https://www.jstage.jst.go.jp/article/jseme1968/32/70/32_70_16/_article/-char/en">Obara, Kamiwaki, Ohsumi, "Fundamental study of accuracy of wire EDM, 1st report", J. Japan Society of Electrical Machining Engineers (1998)</a><span class="why">The slot is the wire, plus its vibration, plus the gap on each side.</span></li>
+    <li><a href="https://online.flippingbook.com/view/954192180/1643">Machinery's Handbook, 31st ed., p. 1479</a><span class="why">The wire itself is only made to ±1 µm.</span></li>
+    <li><a href="https://www.mitsubishielectric.com/fa/our-stories/037/index.html">Mitsubishi Electric, "Our stories 037" (2024)</a><span class="why">A wire machine guaranteed to ±2 µm: "about two microns". One maker's guarantee, for its MP2400.</span></li>
+    <li><a href="https://www.3erp.com/blog/cnc-machining-tolerances/">Ye, "A complete guide to standard machining tolerances", 3ERP</a> and <a href="https://www.wftv.com/contributor/why-manufacturers/CJK2OWSV5A42DIDROGFBFDFSO4/">Heron, "Why manufacturers can't treat machining tolerances as an afterthought", WFTV (2026)</a><span class="why">Tolerances "can never be zero in practice"; "zero tolerance machining" is a marketing term.</span></li>
+    <li><a href="https://www.pmpa.org/cribsheet-why-do-we-say-tenths-instead-of-ten-thousandths/">Wynn, PMPA Craftsman Cribsheet #128 (2024)</a> and <a href="https://www.qualitymag.com/articles/93585-precision-speak">Cox, "Precision speak", Quality Magazine (2016)</a><span class="why">How shops actually talk about it: tenths and microns.</span></li>
+    <li><a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=114258">"Diameter of scalp hair", BioNumbers 114258</a><span class="why">Two microns against a 60 µm hair: a thirtieth.</span></li>
+  </ol>
+
+  <h2>Our own arithmetic</h2>
+  <p class="claim">Numbers we worked out ourselves, with what went in.</p>
+  <ol class="src">
+    <li><b>The pin's sink, about 18 seconds.</b><span class="why">Steel pin 10 mm across and 40 mm long (7,850 kg/m³, so it presses the air at about 3.1 kPa), a 20 mm plate on a flat table, the pin starting 0.5 mm in, air viscosity 1.85 × 10⁻⁵ Pa·s, a fit of 20 µm on the diameter (10 µm a side), the pin leaning toward one wall. Leak through the ring gap from the Westport patent's formula, which grows with the cube of the gap. Sink speed falls as the pin goes deeper, so the time to depth H is (H² − L₀²) / 2k, with k ≈ 11 mm²/s: about 18 s. A centered pin and one touching the wall give 14–36 s. This is calculated, not measured: we found no filmed or timed demonstration to compare it with.</span></li>
+    <li><b>Why the table matters.</b><span class="why">With an open bottom, only air drag in the gap holds the pin (about 0.002 N per m/s against its 0.24 N weight), so it would simply drop through.</span></li>
+    <li><b>A two-micron fit would take hours.</b><span class="why">The sink time grows with 1 / (gap)³. A 2 µm fit is 10 times smaller than 20 µm, so 1,000 times slower: 18 s × 1,000 ≈ 5 hours, 4–10 hours across the same range.</span></li>
+    <li><b>Tens of thousands of sparks a second.</b><span class="why">1 / (0.75 µs + 30 µs) ≈ 32,500 a second at the published test's settings (Micromachines 2025). Donohue gives up to 250,000 as the top end.</span></li>
+    <li><b>Thirty to forty microns of overcut on each side.</b><span class="why">(0.335 mm slot − 0.25 mm wire) / 2 ≈ 0.04 mm (Jameson, via Wikipedia). The published one-pass offset: 0.156 mm − 0.125 mm wire radius = 0.031 mm.</span></li>
+    <li><b>Up to twice the pin's whole fit.</b><span class="why">30–40 µm a side against a 20 µm fit: 1.5 to 2 times.</span></li>
+    <li><b>Sixty, fifteen, three.</b><span class="why">The paper's wire-center offsets on three passes, 0.186, 0.140 and 0.128 mm, minus the 0.125 mm wire radius: 61, 15 and 3 µm from the wire's edge to the final line.</span></li>
+    <li><b>A micron per degree, a micron and a half per day.</b><span class="why">10.5–12.2 × 10⁻⁶ per °C × 100 mm (our plate) = 1.05–1.22 µm per °C. Times the 1.5 °C daily drift ≈ 1.6–1.8 µm, rounded in the video to "a micron and a half": about half the 3 µm the last sparks jump.</span></li>
+    <li><b>The same as a guitar string.</b><span class="why">0.25 mm wire against a 0.010 in (0.254 mm) high E string.</span></li>
+    <li><b>A thirtieth of a hair.</b><span class="why">2 µm / 60 µm = 1/30 (1/40 against an 80 µm hair).</span></li>
+  </ol>
+
+  <h2>What we couldn't pin down</h2>
+  <ol class="src">
+    <li><b>No timed demo of a sinking pin.</b><span class="why">We searched shop forums, papers and videos and found none, so the cold open's timing comes only from the calculation above.</span></li>
+    <li><b>"Holds it at one temperature."</b><span class="why">Machine makers list chillers and cooling units but publish no ±°C figure we could open. The ±0.5 °C is a chiller maker's rating, not a machine spec.</span></li>
+    <li><b>"The steel takes the water's temperature."</b><span class="why">Our reasoning from the patents above (the work sits submerged in fluid held at a set temperature); no source states it in those words.</span></li>
+    <li><b>The rough-cut numbers are one test.</b><span class="why">61, 15 and 3 µm come from one machine's table, in an oil bath. Other machines and settings differ.</span></li>
+    <li><b>±2 µm is a best case.</b><span class="why">It is one maker's guarantee for its precision model; the page gives no room temperature for it.</span></li>
+  </ol>
+
+  <footer>Found a mistake? Say so in the video's comments. We'd rather fix it than be wrong.<br>Music and sound in the video are original.</footer>
+</main>
+</body>
+</html>
